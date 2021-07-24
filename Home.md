@@ -1,8 +1,3 @@
-GIT and GITHUB workflow
-=======================
-V2
-
-
 **Section 1 (General Setup)**
 
 After creating a fork from the original Github (sdg-ai) on your own Github account:
