@@ -10,7 +10,7 @@ git clone https://github.com/<user>/potholes_detection_sys.git
 *Go to cloned project folder (e.g. climate-scanner) and:*
 
 ```
-git remote add upstream https://github.com/sdg-ai/climate-scanner.git
+git remote add upstream https://github.com/SkanderSoltani/potholes_detection_sys.git
 git remote -v
 ```
 *Tell git to ignore files that your IDE or editor writes automatically to project folders:*
